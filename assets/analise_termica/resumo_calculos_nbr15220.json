@@ -1,0 +1,64 @@
+{
+  "local": {
+    "cidade": "Campo Novo de Rondônia - RO",
+    "latitude": -10.5969,
+    "longitude": -63.6122,
+    "altitude_m": 134,
+    "zona_bioclimatica": "ZB8 (ABNT NBR 15220-3 / Revisão 2024)",
+    "clima_koppen": "Am (Equatorial Quente e Úmido)"
+  },
+  "geometria_solar": {
+    "solsticio_junho_alt_deg": 55.96,
+    "equinocios_alt_deg": 79.4,
+    "solsticio_dezembro_alt_deg": 77.16,
+    "dias_sol_norte_ano": 237,
+    "dias_sol_sul_ano": 128,
+    "datas_zenite_90": [
+      "22-23 de Fevereiro",
+      "17-19 de Outubro"
+    ]
+  },
+  "envoltorio_nbr15220": {
+    "cobertura_convencional": {
+      "U_W_m2K": 2.07,
+      "FSo_pct": 5.39,
+      "fluxo_pico_W_m2": 69.9,
+      "limite_nbr15220_zb8_U": 2.3
+    },
+    "cobertura_dupla_projeto": {
+      "U_W_m2K": 0.23,
+      "FSo_pct": 0.12,
+      "fluxo_pico_W_m2": 3.2,
+      "reducao_calor_pct": 95.4,
+      "atende_nbr15220_zb8": true,
+      "atende_nbr15575_nivel_superior": true
+    },
+    "parede_convencional": {
+      "U_W_m2K": 2.25,
+      "CT_kJ_m2K": 152.0,
+      "FSo_pct": 4.96,
+      "fluxo_pico_W_m2": 55.0
+    },
+    "parede_cca_projeto": {
+      "U_W_m2K": 0.93,
+      "CT_kJ_m2K": 132.0,
+      "FSo_pct": 0.93,
+      "fluxo_pico_W_m2": 14.8,
+      "reducao_calor_pct": 73.0
+    },
+    "parede_dupla_oeste_projeto": {
+      "U_W_m2K": 0.7,
+      "FSo_pct": 0.38,
+      "fluxo_pico_W_m2": 9.0,
+      "reducao_calor_pct": 83.7
+    }
+  },
+  "ventilacao_natural": {
+    "efeito_chamine_vento_zero_m3_s": 1.65,
+    "efeito_chamine_renovacoes_hora_ACH": 19.4,
+    "ventilacao_cruzada_brisa_6_5kmh_m3_s": 4.05,
+    "ventilacao_cruzada_renovacoes_hora_ACH": 47.6,
+    "razao_abertura_piso_pct": 44.5,
+    "minimo_nbr15220_zb8_pct": 40.0
+  }
+}
